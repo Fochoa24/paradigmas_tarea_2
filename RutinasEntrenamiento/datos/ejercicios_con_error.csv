@@ -1,0 +1,4 @@
+codigo,nombre,tipo,nivel,tiempoMin,semanaUltimoUso,descripcion
+C01,Caminata en cinta,CARDIOVASCULAR,BASICO,20,0,Caminar a ritmo moderado en la cinta.
+C02,Trote continuo,CARDIOVASCULAR,SUPREMO,25,0,El nivel "SUPREMO" no existe: debe provocar un error de formato.
+F01,Sentadilla,FUERZA,BASICO,15

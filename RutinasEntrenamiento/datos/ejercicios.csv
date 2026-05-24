@@ -1,0 +1,25 @@
+codigo,nombre,tipo,nivel,tiempoMin,semanaUltimoUso,descripcion
+C01,Caminata en cinta,CARDIOVASCULAR,BASICO,20,0,Caminar a ritmo moderado en la cinta, manteniendo una postura erguida y respiración constante.
+C02,Bicicleta estática suave,CARDIOVASCULAR,BASICO,18,0,Pedalear con resistencia baja, sin tensión en hombros, durante todo el intervalo.
+C03,Elíptica introductoria,CARDIOVASCULAR,BASICO,15,1,Movimiento fluido en elíptica a baja intensidad para activar el sistema aeróbico.
+C04,Trote continuo,CARDIOVASCULAR,INTERMEDIO,25,0,Trotar a ritmo constante, controlando la respiración y la cadencia de los pasos.
+C05,Remo moderado,CARDIOVASCULAR,INTERMEDIO,22,0,Remar con técnica completa: empuje de piernas, tronco y brazos en secuencia.
+C06,Saltar la cuerda,CARDIOVASCULAR,INTERMEDIO,15,2,Saltos continuos con cuerda, alternando ritmo, manteniendo los codos cerca del cuerpo.
+C07,Intervalos en bicicleta,CARDIOVASCULAR,AVANZADO,30,0,Alternar 1 minuto fuerte y 1 minuto suave en bicicleta, repitiendo el ciclo.
+C08,Carrera en pendiente,CARDIOVASCULAR,AVANZADO,28,1,Correr en cinta con inclinación, aumentando la exigencia cardiovascular.
+C09,Burpees aeróbicos,CARDIOVASCULAR,AVANZADO,20,0,Serie continua de burpees a ritmo sostenido para elevar la frecuencia cardíaca.
+C10,Sprints HIIT,CARDIOVASCULAR,ALTO_RENDIMIENTO,25,0,Sprints máximos de 30 segundos con descanso breve, repetidos en bloques.
+C11,Circuito metabólico,CARDIOVASCULAR,ALTO_RENDIMIENTO,35,0,Circuito de alta intensidad combinando saltos, remo y carrera sin pausas largas.
+C12,Battle ropes intenso,CARDIOVASCULAR,ALTO_RENDIMIENTO,18,3,Ondas explosivas con cuerdas de batalla, manteniendo el core activado.
+F01,Sentadilla con peso corporal,FUERZA,BASICO,15,0,Flexionar rodillas y cadera bajando el tronco, manteniendo la espalda recta.
+F02,Flexiones asistidas,FUERZA,BASICO,12,0,Flexiones apoyando las rodillas, bajando el pecho de forma controlada.
+F03,Plancha frontal,FUERZA,BASICO,10,1,Mantener la posición de plancha con el cuerpo alineado y el abdomen contraído.
+F04,Prensa de piernas,FUERZA,INTERMEDIO,20,0,Empujar la plataforma con las piernas, sin bloquear por completo las rodillas.
+F05,Press de banca con mancuernas,FUERZA,INTERMEDIO,22,2,Empujar las mancuernas hacia arriba desde el pecho, controlando la bajada.
+F06,Remo con barra,FUERZA,INTERMEDIO,20,0,Tirar de la barra hacia el abdomen con la espalda firme y los codos pegados.
+F07,Peso muerto convencional,FUERZA,AVANZADO,25,0,Levantar la barra desde el suelo con cadera y piernas, manteniendo la espalda neutra.
+F08,Dominadas,FUERZA,AVANZADO,18,1,Elevar el cuerpo desde la barra hasta superar el mentón, sin balanceo.
+F09,Sentadilla con barra,FUERZA,AVANZADO,24,0,Sentadilla profunda con barra sobre los hombros, controlando todo el recorrido.
+F10,Cargada de potencia,FUERZA,ALTO_RENDIMIENTO,28,0,Levantamiento explosivo de la barra desde el suelo hasta los hombros.
+F11,Sentadilla overhead,FUERZA,ALTO_RENDIMIENTO,26,0,Sentadilla manteniendo la barra sobre la cabeza con los brazos extendidos.
+F12,Arranque olímpico,FUERZA,ALTO_RENDIMIENTO,30,0,Llevar la barra del suelo a posición sobre la cabeza en un solo movimiento explosivo.
